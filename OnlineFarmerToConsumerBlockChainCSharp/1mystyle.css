@@ -1,0 +1,35 @@
+body
+{
+	 background-attachment:fixed;
+	 /*background-color:;*/
+	 background-color:#FCE8D7;
+	 	 background-position:center;
+	 margin-left:0px;
+	 margin-top:0px;
+	font-family:Arial,Helvetica,Verdana;
+}
+td
+{
+	font-family:Arial;
+	font-size:12px;
+	font-weight:bold;
+	/*font-style:italic;*/
+}
+a
+{
+	color:#090F88;
+		font-family:Arial,Helvetica,Verdana;
+	font-size:12px;
+	font-weight:bold;
+}
+td a
+{
+	color:#090F88;
+		font-family:Arial,Helvetica,Verdana;
+	font-size:12px;
+	font-weight:bold;
+}
+input
+{
+	font-weight:bold;
+}

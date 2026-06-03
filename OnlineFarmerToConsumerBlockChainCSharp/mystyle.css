@@ -1,0 +1,48 @@
+﻿/*BACKGROUND: #f2faff;*/
+
+BODY {
+	FONT-SIZE: 14px;  LINE-HEIGHT: 1.5em; 
+	FONT-FAMILY: Arial, Helvetica;
+	/*background-color:#FADEED;*/
+	background-color:#B9FFDF;
+	
+margin-left:0px;
+	margin-top:0px;
+
+}
+.myheaderforform
+{
+	font-family:Arial;
+	font-size:18px;
+	font-weight:bold;
+	color:Red;
+	background-color:#B9FFDF; 
+}
+table
+{
+	/*background-color:#f2faff;*/
+		background-color:#B9FFDF;
+}
+td
+{
+	font-family:Arial;
+	font-size:14px;
+	font-weight:bold;
+	/*background-color:#FADEED;*/
+	background-color:#B9FFDF;
+}
+a
+{
+	color:Maroon;
+	font-family:Arial;
+	font-size:12px;
+	font-weight:bold;
+}
+.toplink
+{
+	color:Maroon;
+	font-family:Arial;
+	font-size:12px;
+	font-weight:bold;
+	text-align:center;
+}
